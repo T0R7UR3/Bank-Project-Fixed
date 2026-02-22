@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "IT145_SP3_BankClassProject/1.0.0": {
+        "runtime": {
+          "IT145_SP3_BankClassProject.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "IT145_SP3_BankClassProject/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
